@@ -1,0 +1,423 @@
+CapitalFusion: Integrating Business Ventures and 
+Funding Opportunities 
+Final Year Project Proposal 
+Session 2022-2026 
+A project submitted in partial fulfilment of the  
+COMSATS University Degree 
+of  
+BS in Computer Science / Software Engineering (CUI) 
+Department of Computer Science 
+COMSATS University Islamabad, Lahore Campus 
+16 March 2025 
+  2 of 20 
+ 
+Project Registration 
+Project ID (for office use)   
+Type of project [  ] Traditional              [✔] Industrial  [  ] Continuing 
+Nature of project [✔] Development            [  ] Research & Development  
+Sustainable Development 
+Goals(SDGs) 
+[  ] Good Health and Well-Being                      [  ] Quality Education  
+[✔]  Industry, Innovation, and Infrastructure     [  ] Gender Equality 
+[  ] Decent Work and Economic Growth           [  ]  Climate Action 
+Area of specialization 
+[  ] Artificial Intelligence (AI)   [  ] Data Science and Analytics 
+[  ] Internet of Things (IoT)       [  ] Blockchain        
+[  ] Mobile App Development   [✔]  Web Development               [  ] Cybersecurity 
+[  ] Game Development             [  ]  Natural Language Processing (NLP)  
+Project Group Members 
+Sr.# Reg. # Student Name CGPA Email ID Phone # Signature 
+(i) FA22-BSE
+112 
+Hafiz Muhammad 
+Hamza Noor 3.05 FA22-BSE
+112@cuilahore.edu.pk 
++92 324 
+9143446 Hamza 
+(ii) FA22-BSE
+120 Hamayal 2.92 FA22-BSE
+120@cuilahore.edu.pk 
++92 336 
+0123412 Hamayal 
+(iii) FA22-BSE
+084 
+Muhammad 
+Jehanzaib 3.49 FA22-BSE
+084@cuilahore.edu.pk 
++92 325 
+6548564 M.Jehanzaib 
+Declaration: FYP group members have cleared all prerequisite courses For FYP-I  as per their degree requirements. 
+For BS(Software Engineering) 
+(CSC241 Object Oriented Programming, CSE291 Introduction to Software Engineering , CSC371 Database 
+Systems-I , HUM102  Report Writing Skills)  
+Plagiarism Free Certificate 
+This is to certify that, I am Hafiz Muhammad Hamza Noor S/o Muhammad Manscha, group leader of FYP 
+under registration no CUI /FA22-BSE-112/LHR at the Computer Science Department, COMSATS Institute 
+of Information Technology, Lahore. I declare that my FYP proposal is checked by my supervisor and the 
+similarity index is 3% that is less than 20%, an acceptable limit by HEC. The report is attached herewith as 
+Appendix A. 
+Date: 14/03/2025  Name of Group Leader: Hafiz Muhammad Hamza Noor  Signature: Hamza 
+Name of Supervisor: Ms. Humaira Afzal  Co-Supervisor (if any):  ____________________ 
+Designation:  Lecturer, Computer Science Designation:  _____________________ 
+Signature:  _____________________  Signature:  _____________________ 
+ 
+Project Abstract  
+The project targets a platform for entrepreneurship and investment named “Capital Fusion”. 
+This will be a linkage between investors and entrepreneurs and act as a bridge between them 
+by providing the place for pitching, judging, and motivating innovative business ideas. The 
+investors are always in the search of good ideas so that they can invest their funds, on the 
+other hand, many entrepreneurs have excellent business ideas but face problems in 
+developing them. This platform shall manage to bring more accessibility, safety, and 
+efficiency to the process of investment by bridging investors and entrepreneurs.  
+The system collects and keeps information about investors and entrepreneurs. Investors 
+investigate and assess prospects based on a systematic ranking system and market potential. 
+Entrepreneurs present their ideas. The KYC verification process is implemented to make 
+sure that investors and entrepreneurs are real and to increase platform security. The software 
+also allows easy and simple communication through chat, video conferences, and secure 
+document exchange. With AI support, the platform helps entrepreneurs build business posts 
+and gives real-time recommendations. 
+1 Introduction 
+In today's technological age entrepreneurship is flourishing with new business ideas coming 
+up every other day but many entrepreneurs find it challenging to get the funding required to 
+put their ideas into practice. On the other hand, investors are also on the lookout for new 
+and high potential projects into which they can invest money safely. This is what is required 
+to bridge the gap between entrepreneurs and investors and promote new ideas in business 
+development in a very tech-savvy world today. 
+The aim of the project is to develop "CapitalFusion," a platform that was intentionally 
+designed to connect entrepreneurs with potential investors. Entrepreneurs come here to 
+present their ideas while investors come to analyze and in the long run invest in the most 
+suitable prospects for them based on their interest. By providing a structured platform, we 
+make the investment process easier and encourage creativity in turning ideas into successful 
+businesses. 
+1.1 Main Components of Our System: 
+1.1.1 Business Pitch Creation and AI Assistance 
+Allowing users to create business pitches using our platform, the AI will suggest and assist 
+in refining the pitch for clarity and impact. Users can present their ideas well enough, 
+highlight the key points, and make the presentations more perfect to investors. 
+3 of 20 
+1.1.2 Investor’s Perspective with AI Suggestions 
+Investors will have their own portal to review business pitches and the AI will carry out a 
+review of the pitches pointing out the strengths, risks, and areas to improve. This will greatly 
+assist the investors in making better decisions and will streamline the whole evaluation 
+process. 
+1.1.3 Integrated Chat and Audio/Video Meetings 
+To enhance business interaction and communication between entrepreneurs and its backers, 
+the platform will integrate an in-browser messaging system with audio and video calling 
+functionality. Thus, discussions, negotiations, and fully-fledged meetings can be conducted 
+without the need for any other third-party applications. 
+1.1.4 Community Groups 
+One can easily join community groups composed of entrepreneurs and investors. These 
+groups become spaces for sharing ideas about the best strategies and tactics to achieve 
+business success. In such groups, the person learns the best practices and can also receive 
+mentorship while fostering collaboration that grows businesses. 
+1.1.5 Tax Registration Guide 
+A step by step guide will be available to help you as a user register your taxes. This guide 
+will inform you of the legal requirements as well as documentation and procedure details, 
+thus saving you from the daunting task of complying with tax laws. 
+1.1.6 AI Chatbot Assistance 
+An AI-powered chatbot will be integrated into the platform for user support in answering 
+frequently asked questions. The chatbot will give instant support in matters regarding 
+business registration, pitch, connection with investors, and any other questions regarding 
+the platform. 
+1.1.7 Secure File Transfers 
+In a attempt to maintain confidentiality and security of data, our system will facilitate secure 
+file transfer. Through this channel, users will be able to share business documents, 
+agreements, and other sensitive information with end-to-end encryption against 
+unauthorized access. 
+1.1.8 KYC Verification 
+The Know Your Customer (KYC) validation is meant for ascertaining the real identity of 
+the users. Which also needs the users to do their identity verification before they can access 
+the specific features added security as well as trust layers. 
+4 of 20 
+1.1.9 Admin Role and Management 
+Admins will have their portal from where they may review and confirm the KYC documents 
+for the further verification of the identity of the users. User profile management, updating 
+information, and overseeing the general running of the system is thereby undertaken by 
+them. This shall ensure that the system is secure and healthy. 
+1.1.10 Investor and Entrepreneur Dashboards 
+The platform will offer separate dashboards for investors and entrepreneurs. It will be from 
+the investor dashboard that all investment activities, success metrics, and portfolio details 
+will be visible while that of the entrepreneur will show funding progress and key business 
+activities. Such dashboards will help the users manage their works easily. 
+1.1.11 Financing Calculators 
+The platform will consist of financing calculators for investors, business owners, and the 
+general public. These calculators will assist users estimate funding necessities, capability 
+returns, and investment dangers. Entrepreneurs can use them to plan budgets, mission 
+earnings, and examine monetary feasibility, while buyers can compare expected returns on 
+investment. Public users, even those without an account, may even have access to those 
+calculators to explore one of a kind economic situations earlier than joining the platform. 
+2 Success Criterion  
+A set of benchmarks has been laid out which, when met, would improve the process for 
+matching investors and businesses and would make the platform more effective. By 
+meeting these benchmarks, a transition will smoothly be effected from the process of 
+traditional networking to the use of some advanced methods. 
+2.1  Effective business and investor matching 
+This benchmark will improve the investor-business match process and thereby validate the 
+effectiveness of the Online Investment Platform. If cleared, it will prove the shift from 
+traditional networking to enhanced matching methodology liability. 
+2.2 AI-Powered company Promotion and Exposure 
+The percentage of users who experienced an upsurge in engagement and reach after using 
+AI-generated posts for their business promotion is over 70%. Investors' engagement on 
+posts done with AI support increased by 50%. 
+5 of 20 
+2.3 Secure Cooperation and Smooth Communication  
+Chat and video conferencing via our API are guaranteed to be online for at least 90% of the 
+duration (or a Socket.io alternative is available). 80% of users agree with the post-survey 
+feedback about the integrated document sharing and satisfaction of it.  
+2.4 KYC transactions that are both secure and effective:   
+Compared to standard onboarding methods, we experienced a 50% reduction in time taken 
+for KYC verification. There have been no reported data leaks due to the implementation of 
+role-based access control (RBAC) with JWT authenticated login.    
+2.5 Enhanced User Engagement and Retention:   
+During the first quarter of the year, a minimum of 75% of registered investors and firms 
+actively utilized the platform on a monthly basis. Based on feedback questionnaires, the 
+average client satisfaction score is 4 out of 5.  
+2.6 Reductions in time and effort compared to usual procedure: 
+Using traditional networking approaches, startups take 30% longer to first investor meetings 
+compared to our platform. At least 50% of investors claim the platform has drastically 
+shortened their decision making process compared to manual sourcing methods.  
+3 Related work 
+Finja Invest: The very first and only peer-to-peer financing platform licensed by Security 
+and Exchange Commission of Pakistan. Primarily seeks to fill a financial void with micro, 
+small, medium enterprises (MSMEs) in the FMCG supply chain and others. It encourages 
+investment from either institutional or individual investors, but does not have good business 
+networking documents, sharing features, or live pitching. [1] 
+Mahaana: The first fully digital Asset Management Company in the country licensed by 
+SECP. It provides a wide range of wealth management services with the aim of increasing 
+investment participation from the general public. However, there is no direct engagement 
+between investors and business owners, real-time chat, or business deal management is 
+available. [2] 
+KASB KTrade: This is one of the leading stock brokerage houses in Pakistan, who provides 
+stock trading services alongside educated comments and a convenient working environment 
+for the investors. It is prominent in the stock trading, but does not provide for business 
+pitching, secure document sharing, or virtual meetings with investors. [3] 
+6 of 20 
+Abbasi and Company: This Company is involved in the trading of stocks and commodities, 
+as well as in advisory services and conducting market analysis. However It does not have 
+facilities for integrated business investments or business virtual collaboration. [4] 
+Arif Habib Limited (AHL): This is Pakistan’s largest securities brokerage, investment 
+banking, and research firm, offering extensive services but lacking a platform that directly 
+connects business owners with investors in real-time. [5] 
+Shark Tank Pakistan: This is a televised platform where entrepreneurs pitch their ideas to 
+a panel of investors, aiming to secure funding and mentorship. While it provides exposure 
+and funding opportunities, it lacks an online ecosystem for continuous collaboration, 
+document sharing, real-time chat, and direct business negotiations. [6] 
+3.1 What is Unique in Our Project? 
+Our platform’s mission is to bring together fragmented business investment services into a 
+cohesive online marketplace. Unique features includes an investment ecosystem that caters 
+to all startups and even well-established businesses. Investor-business matchmaking with 
+the help of AI. The investor is matched with businesses depending on their performance, 
+growth potential, and investments made in the business. Secure virtual meetings and chat 
+options for real-time and fast decision-making. Submission and review system for business 
+pitches to aid in closing deals. Real-time collaboration tools include virtual meetings, 
+document sharing, and live business pitching.    
+3.2 Comparison Table 
+A comparative table of applications related to the study of the need for the proposed 
+system is mentioned herein. 
+Functionality Finja 
+Invest 
+Mahaana KTrade Abbasi 
+& Co. 
+Proposed 
+Platform 
+AHL Shark 
+Tank 
+PK 
+Register Business 
+Owners 
+✔ 
+✘ 
+✘ 
+✘ 
+✘ 
+Register Investors 
+✔ 
+✔ 
+✔ 
+✔ 
+✔ 
+Business Pitching 
+✘ 
+✘ 
+✔ 
+✔ 
+✔ 
+✔ 
+✘ 
+Real-time Chat & 
+Video Meetings 
+✘ 
+✘ 
+✘ 
+✘ 
+✘ 
+✘ 
+✔ 
+✔ 
+✘ 
+Secure
+ Sharing 
+ Document 
+✘ 
+✘ 
+✘ 
+✘ 
+✘ 
+✘ 
+✔ 
+✔ 
+✔ 
+7 of 20 
+AI-based Investment 
+Recommendations 
+Peer-to-Peer 
+Financing 
+✘ 
+✔ 
+✘ 
+✘ 
+✘ 
+✘ 
+✘ 
+✘ 
+✘ 
+✘ 
+✔ 
+✘ 
+Table 1: Comparison Table 
+4 Project Rationale 
+✘ 
+✔ 
+Most of the startups and small businesses in Pakistan lack adequate accessibility and 
+approach to investment due to the absence of any centralized system where structured 
+submitted business ideas are readably available for them. Old-fashioned networking is not 
+secure and inefficient as well. Conversely, startup businesses lack worthy companies to 
+invest in due to the unavailability of faith in the information provided, hence the absence of 
+any proportionate system for propositioning businesses. 
+This project sets out to address these challenges by providing a structured, and secure 
+platform with AI assistance for the entrepreneur to effectively present the business 
+opportunity to potential investors. Unlike the average platforms, this system will give 
+Verified Users, KYC-Backed Investor and Business Profiles, AI Business Matchmaking, 
+and Video Conferencing integrated into one secure platform for direct and professional 
+interaction. 
+Moreover, it will create a system of sharing documents for startups in a way that they can 
+share their business plans and financial documents with only authenticated investors, thus 
+ensuring that the documents remain confidential and safe. Combining it with the optimized 
+Gemini AI model will assist startups in creating strong investment proposals that will help 
+them raise funds. 
+By resolving these, the proposed platform will change the state of the startup investment 
+ecosystem in Pakistan. It will then become easier for both startups and investors to work 
+with security and trust. 
+4.1 Objectives 
+ The main challenge in this project is to design a web-based startup investment and 
+networking platform that would enable seamless interaction between entrepreneurs 
+and investors, while securing data and in the backdrop removing distrust between 
+interested parties. 
+ To develop a system that would make an accurate and efficient recommendation 
+of investments. 
+ Add KYC verification to authenticate investors and enhance the platform's 
+credibility. 
+8 of 20 
+ Integrating a communicative process chat and video conferencing system can be 
+developed and integrated within the platform. The feature should enable secure 
+document sharing with the startups who can be able to share their private 
+information with only investor-verified individuals. 
+ Startup-friendly pitches with this AI-assisted pitch creation tool developing an 
+offering that is professional, data-driven, and compelling.  
+ A subscription model can be introduced for premium features that unlock enhanced 
+value for all users. 
+ Build a comprehensive admin dashboard for platform management, KYC 
+approvals, and user analytics.  
+4.2 Scope of the Project: 
+The proposed system is intended to facilitate and optimize the startup investment process 
+while making sure of security and data privacy regarding the investors. It is available to 
+any businessman looking for funds and to any investor willing to find out reliable 
+commercial activities.  
+Deliverables: A fully-operational investment and networking platform provisioned with 
+AI-assisted matchmaking, chat, video conferencing, and document sharing. Secure KYC
+verified environment creates transparency and trust between startups and investors. The 
+AI-driven investment recommendation system ensures a high funding opportunity success 
+rate. An administrative dashboard which is very comprehensive will be used for 
+monitoring the platform and managing the users.  
+Key Features: Register your startup and create a business profile, and let the system itself 
+assist you in generating a pitch. The dashboard will provide investors with profiles of 
+potential startups as well as a tool for scheduling meetings with them. An AI-driven chat 
+and video system for hosting meetings at any place, and at any time. Privacy-controlled 
+document sharing will be used for the upload of confidential data. Access to insights and 
+heightened matchmaking benefits. 
+Project Timeline: The project will span 12 months in its inception and is broken down 
+into major phases as described below: 
+ Design & Planning (Months 1-3): Arriving at a agreement on all points regarding 
+UI/UX designs, database schema, and AI training. 
+ Development (Months 4-9): Incorporates the core features, including 
+authentication, AI matchmaking, chat, and collaboration for sharing documents. 
+ Testing & Security Enhancements (Months 10-11): Comprehensive testing, 
+identification of weaknesses and refining AI models. 
+ Enhancements (Months 10-11): Extensive testing, identification of vulnerabilities, 
+and refining the model. 
+9 of 20 
+5 Proposed Methodology and Architecture 
+5.1 Proposed Methodology:  
+We will operate the Agile Methodology into our system. Agile will fit fine with small
+scale to medium projects because it carries out continuous better improvement and 
+adaptability. Agile features the following iterative steps:  
+ Gather the Requirements  
+ Design Requirements  
+ Construction/Iteration  
+ Testing/Quality Assurance  
+ Deployment  
+ Feedback & Continuous Improvement 
+Our project will also be broken down into multiple sprints in which all of the above 
+processes will take place in every sprint, gradually moving toward the final system to be 
+developed. After developing each sprint, we will perform unit testing and integration 
+testing. Unit testing implies testing the newly developed module in isolation. Integration 
+testing is meant to ensure smooth interaction between the new and existing modules. 
+5.2 Proposed Architecture: 
+We will opt for a layered architecture. This will allow us to implement modular 
+development where different components remain independent yet connected. This makes 
+the system scalable, maintainable, and well adaptable to future modifications. 
+Our proposed system will have the following layers: 
+5.2.1 Presentation Layer: 
+ Will manage the user interface (UI) with Next.js 
+ Will manage views for investors and entrepreneurs, such as business pitches and 
+investor profiles, and options for communication. 
+ The UI will be responsive, user-friendly and would work well on all devices.  
+ Implement the Next.js frontend on Vercel to have a solution that will be high
+performance and scalable.  
+5.2.2 Business Logic Layer:  
+It will build the core application logic and interaction between components. Implemented 
+using serverless functions (API routes in Next.js) or a Node.js/Express.js backend if the 
+required features are too complex.  
+Core functions provided by this layer:  
+ AI-driven business-investor matchmaking. 
+10 of 20 
+ AI-powered software that inspires business ideas for the entrepreneur’s idea 
+box. 
+ AI-based software that creates summaries of all your pitches for investors. 
+ AI chatbot assistant for general user guidance and investor-entrepreneur 
+support. 
+ Secure file-sharing solutions o Integrated Instant Messaging and Video 
+conferencing feature. 
+ AI-based investment recommendation engine. 
+ Image storage in Cloudinary. The image should be secure and stored in an 
+encrypted Base64 format for added security.  
+5.2.3 Data Access Layer: 
+ The system has all the data that goes into businesses, investors, interactions, and 
+transactions managed in this layer. We will have a NoSQL database for the 
+flexibility to accommodate business profiles, pitches, and investor preferences. 
+ Firebase Firestore can be used for real-time updates if needed.  
+ Other security mechanisms like encryption and role-based access will be added to 
+keep our data clean and safe.  
+ We will use Cloudinary to store images securely, where we will be able to grow 
+and handle optimized media since it is scalable. 
+ We might also apply Base64 conversion post encryption to be extra safe in storing 
+sensitive image data.  
+5.2.3.1 Deployment Strategy:  
+ Frontend, i.e. Next.js hosted on Vercel, since with Vercel its one deployment, 
+super-smooth, and auto-scaling.  
+ Backend functions will be hosted either as Serverless Functions on Vercel, or a 
+Node.js backend on a cloud provider like AWS.  
+ The database will be MongoDB Atlas or Firebase Firestore or any other scalable 
+database.  
+ Set up CI/CD pipelines towards test automation so that the testing and deployment 
+part is easy, even if it's to keep updated and optimize performance.
